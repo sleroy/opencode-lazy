@@ -1,0 +1,18 @@
+{
+  "name": "opencode-lazy",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "description": "Lazy tool and skill loading for OpenCode 2 - merged port of opencode-lazy-loading and opencode-skillful",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@opencode/plugin": "^2.0.27",
+    "search-string": "^3.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "@types/node": "^24"
+  }
+}
