@@ -89,3 +89,9 @@ Once published you can also install from git:
 ## Credits
 
 Built on the work of two MIT-licensed projects; see LICENSE for the combined notice.
+
+---
+
+## Author
+
+Maintained by [Sylvain Leroy](https://sylvainleroy.com/). More articles on AWS migration, Java modernization and AI agents on the [blog](https://sylvainleroy.com/).
